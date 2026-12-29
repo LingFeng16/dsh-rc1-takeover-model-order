@@ -1,0 +1,44 @@
+{
+  "name": "@local/dsh-rc1-takeover-model-order",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DSH 0.4.0-rc.1 takeover bundle: patched model-selection and settings-models UIs with provider drag ordering.",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "vendor/**/*",
+    "BUILD-MANIFEST.json"
+  ],
+  "engines": {
+    "dsh": "0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-commands",
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-ui-responsive",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}

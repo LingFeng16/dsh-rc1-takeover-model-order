@@ -1,0 +1,46 @@
+{
+  "builtAt": "2026-12-28T07:22:08.772Z",
+  "plugin": "@local/dsh-rc1-takeover-model-order",
+  "registrationId": "@local/dsh-rc1-takeover-model-order",
+  "target": "DSH 0.4.0-rc.1",
+  "sources": [
+    {
+      "key": "modelSelection",
+      "package": "@deepseek-ai/dsh-client-ui-model-selection",
+      "originalSha256": "d218636acc56e81a8f1062cc0bcf46611970138640949adf6878adeb52adc363",
+      "patchedSha256": "7ecb4b98269883539358a3f52188618f18407592612540e70138fcfc5a045141",
+      "originalBytes": 109070,
+      "patchedBytes": 112202,
+      "styleSheets": 1
+    },
+    {
+      "key": "settingsModels",
+      "package": "@deepseek-ai/dsh-client-ui-settings-models",
+      "originalSha256": "000f616488d9061591aab82c7bd91856c9fbe16219fe6b3d73dc9a91b347193c",
+      "patchedSha256": "463c3f79bd5fbd25656887377d8d5ca49dfae79db087a96bb31caddb0e7f37cf",
+      "correctedSha256": "c9e4fc2dfa72a58f5f698b73d232ff9cab1a2303be27468ff6a55ba58ea64a3e",
+      "originalBytes": 307938,
+      "patchedBytes": 313566,
+      "styleSheets": 4
+    }
+  ],
+  "officialModelDragMarkersPreserved": 3,
+  "postPatchFix": {
+    "reason": "Keep official model-row dragstart alive inside an expanded provider card; do not preventDefault when the provider card itself is non-draggable.",
+    "correctedBundleSha256": "c9e4fc2dfa72a58f5f698b73d232ff9cab1a2303be27468ff6a55ba58ea64a3e"
+  },
+  "output": {
+    "client.js": {
+      "bytes": 426885,
+      "sha256": "efacef33e5e41e6d0a4b089129348e8adc72ce239f9a5495ac753e47f60c31cb"
+    },
+    "vendor/schemastery.mjs": {
+      "bytes": 22981,
+      "sha256": "bc1eca05520ca46a77eb60ffa5128d4d9d97c2463bdea18e8d1fadafcfe1317f"
+    },
+    "vendor/cosmokit.mjs": {
+      "bytes": 17160,
+      "sha256": "ba44c0871656e4c7cac2c3c8a2ff644e0d2eb9d6bda7f6355866d686d513268e"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Bundle patch for DSH 0.4.0-rc.1.
+# Disable the stock client plugin rows before inserting this bundle's single host/client row.
+# Row ids come from `dsh --profile web --dump-config`: ui-model-selection / ui-settings-models.
+- id: ui-model-selection
+  disabled: true
+- id: ui-settings-models
+  disabled: true
+- insert:
+    - id: rc1-takeover-model-order
+      name: '@local/dsh-rc1-takeover-model-order'
